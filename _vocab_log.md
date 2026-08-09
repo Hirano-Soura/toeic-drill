@@ -438,3 +438,23 @@ obstruct | 2026-08-09
 [句] in the vicinity of A | 2026-08-09
 [句] at A's own risk | 2026-08-09
 [句] be advised to do | 2026-08-09
+appraisal | 2026-08-10
+probation | 2026-08-10
+morale | 2026-08-10
+raise | 2026-08-10
+bonus | 2026-08-10
+tenure | 2026-08-10
+seniority | 2026-08-10
+layoff | 2026-08-10
+severance | 2026-08-10
+onboarding | 2026-08-10
+mentor | 2026-08-10
+milestone | 2026-08-10
+commend | 2026-08-10
+promotion | 2026-08-10
+excel | 2026-08-10
+[句] be promoted to A | 2026-08-10
+[句] on the basis of A | 2026-08-10
+[句] fall short of A | 2026-08-10
+[句] in recognition of A | 2026-08-10
+[句] live up to A | 2026-08-10
