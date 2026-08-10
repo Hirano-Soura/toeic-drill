@@ -458,3 +458,23 @@ excel | 2026-08-10
 [句] fall short of A | 2026-08-10
 [句] in recognition of A | 2026-08-10
 [句] live up to A | 2026-08-10
+prototype | 2026-08-11
+patent | 2026-08-11
+innovation | 2026-08-11
+feasibility | 2026-08-11
+laboratory | 2026-08-11
+breakthrough | 2026-08-11
+refine | 2026-08-11
+deploy | 2026-08-11
+collaborate | 2026-08-11
+discontinue | 2026-08-11
+anticipate | 2026-08-11
+preliminary | 2026-08-11
+rigorous | 2026-08-11
+compile | 2026-08-11
+threshold | 2026-08-11
+[句] come up with A | 2026-08-11
+[句] in collaboration with A | 2026-08-11
+[句] be based on A | 2026-08-11
+[句] account for A | 2026-08-11
+[句] on a trial basis | 2026-08-11
