@@ -2,6 +2,27 @@ window.__portalStatus({
  "id": "toeic",
  "days": {
   "2026-08-10": {
+   "headline": "単語が未生成です",
+   "sub": "",
+   "items": [
+    {
+     "label": "単語",
+     "state": "stale",
+     "detail": "未生成"
+    },
+    {
+     "label": "長文",
+     "state": "none",
+     "detail": "—"
+    },
+    {
+     "label": "本編",
+     "state": "none",
+     "detail": "この日は対象外"
+    }
+   ]
+  },
+  "2026-08-11": {
    "headline": "単語15語＋句表現5 つ（人事評価・昇進）",
    "sub": "長文「Memo: Annual Performance Review Cycle」",
    "items": [
@@ -22,7 +43,7 @@ window.__portalStatus({
     }
    ]
   },
-  "2026-08-11": {
+  "2026-08-12": {
    "headline": "単語15語＋句表現5 つ（研究開発・新製品開発（R&D））",
    "sub": "長文「Halverson Instruments Reports Progress on Water Sensor」",
    "items": [
@@ -35,27 +56,6 @@ window.__portalStatus({
      "label": "長文",
      "state": "ready",
      "detail": "あり"
-    },
-    {
-     "label": "本編",
-     "state": "none",
-     "detail": "この日は対象外"
-    }
-   ]
-  },
-  "2026-08-12": {
-   "headline": "単語が未生成です",
-   "sub": "",
-   "items": [
-    {
-     "label": "単語",
-     "state": "stale",
-     "detail": "未生成"
-    },
-    {
-     "label": "長文",
-     "state": "none",
-     "detail": "—"
     },
     {
      "label": "本編",

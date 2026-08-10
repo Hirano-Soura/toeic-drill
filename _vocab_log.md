@@ -438,43 +438,43 @@ obstruct | 2026-08-09
 [句] in the vicinity of A | 2026-08-09
 [句] at A's own risk | 2026-08-09
 [句] be advised to do | 2026-08-09
-appraisal | 2026-08-10
-probation | 2026-08-10
-morale | 2026-08-10
-raise | 2026-08-10
-bonus | 2026-08-10
-tenure | 2026-08-10
-seniority | 2026-08-10
-layoff | 2026-08-10
-severance | 2026-08-10
-onboarding | 2026-08-10
-mentor | 2026-08-10
-milestone | 2026-08-10
-commend | 2026-08-10
-promotion | 2026-08-10
-excel | 2026-08-10
-[句] be promoted to A | 2026-08-10
-[句] on the basis of A | 2026-08-10
-[句] fall short of A | 2026-08-10
-[句] in recognition of A | 2026-08-10
-[句] live up to A | 2026-08-10
-prototype | 2026-08-11
-patent | 2026-08-11
-innovation | 2026-08-11
-feasibility | 2026-08-11
-laboratory | 2026-08-11
-breakthrough | 2026-08-11
-refine | 2026-08-11
-deploy | 2026-08-11
-collaborate | 2026-08-11
-discontinue | 2026-08-11
-anticipate | 2026-08-11
-preliminary | 2026-08-11
-rigorous | 2026-08-11
-compile | 2026-08-11
-threshold | 2026-08-11
-[句] come up with A | 2026-08-11
-[句] in collaboration with A | 2026-08-11
-[句] be based on A | 2026-08-11
-[句] account for A | 2026-08-11
-[句] on a trial basis | 2026-08-11
+appraisal | 2026-08-11
+probation | 2026-08-11
+morale | 2026-08-11
+raise | 2026-08-11
+bonus | 2026-08-11
+tenure | 2026-08-11
+seniority | 2026-08-11
+layoff | 2026-08-11
+severance | 2026-08-11
+onboarding | 2026-08-11
+mentor | 2026-08-11
+milestone | 2026-08-11
+commend | 2026-08-11
+promotion | 2026-08-11
+excel | 2026-08-11
+[句] be promoted to A | 2026-08-11
+[句] on the basis of A | 2026-08-11
+[句] fall short of A | 2026-08-11
+[句] in recognition of A | 2026-08-11
+[句] live up to A | 2026-08-11
+prototype | 2026-08-12
+patent | 2026-08-12
+innovation | 2026-08-12
+feasibility | 2026-08-12
+laboratory | 2026-08-12
+breakthrough | 2026-08-12
+refine | 2026-08-12
+deploy | 2026-08-12
+collaborate | 2026-08-12
+discontinue | 2026-08-12
+anticipate | 2026-08-12
+preliminary | 2026-08-12
+rigorous | 2026-08-12
+compile | 2026-08-12
+threshold | 2026-08-12
+[句] come up with A | 2026-08-12
+[句] in collaboration with A | 2026-08-12
+[句] be based on A | 2026-08-12
+[句] account for A | 2026-08-12
+[句] on a trial basis | 2026-08-12

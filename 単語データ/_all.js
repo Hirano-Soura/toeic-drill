@@ -779,7 +779,7 @@ window.__addVocab({
   ]
 });
 window.__addVocab({
-  "date": "2026-08-10",
+  "date": "2026-08-11",
   "level": "600",
   "theme": "人事評価・昇進",
   "words": [
@@ -808,7 +808,7 @@ window.__addVocab({
   ]
 });
 window.__addVocab({
-  "date": "2026-08-11",
+  "date": "2026-08-12",
   "level": "600",
   "theme": "研究開発・新製品開発（R&D）",
   "words": [
