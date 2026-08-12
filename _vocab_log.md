@@ -478,3 +478,23 @@ threshold | 2026-08-12
 [句] be based on A | 2026-08-12
 [句] account for A | 2026-08-12
 [句] on a trial basis | 2026-08-12
+passport | 2026-08-13
+visa | 2026-08-13
+declare | 2026-08-13
+inspect | 2026-08-13
+screening | 2026-08-13
+immigration | 2026-08-13
+baggage | 2026-08-13
+carry-on | 2026-08-13
+duty-free | 2026-08-13
+compartment | 2026-08-13
+turbulence | 2026-08-13
+confiscate | 2026-08-13
+expiration | 2026-08-13
+identification | 2026-08-13
+exempt | 2026-08-13
+[句] be exempt from A | 2026-08-13
+[句] clear A | 2026-08-13
+[句] be prohibited from -ing | 2026-08-13
+[句] for security reasons | 2026-08-13
+[句] in possession of A | 2026-08-13
