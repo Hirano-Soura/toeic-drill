@@ -1,9 +1,9 @@
 window.__portalStatus({
  "id": "toeic",
  "days": {
-  "2026-08-12": {
-   "headline": "単語15語＋句表現5 つ（研究開発・新製品開発（R&D））",
-   "sub": "長文「Halverson Instruments Reports Progress on Water Sensor」 ／ 本編: 不定詞と動名詞",
+  "2026-08-14": {
+   "headline": "単語15語＋句表現5 つ（人事評価・昇進）",
+   "sub": "長文「Memo: Annual Performance Review Cycle」",
    "items": [
     {
      "label": "単語",
@@ -17,14 +17,14 @@ window.__portalStatus({
     },
     {
      "label": "本編",
-     "state": "ready",
-     "detail": "G 不定詞と動名詞"
+     "state": "stale",
+     "detail": "未生成"
     }
    ]
   },
-  "2026-08-13": {
-   "headline": "単語15語＋句表現5 つ（空港保安・出入国）",
-   "sub": "長文「Getting Through the Airport: A Traveler's Checklist」",
+  "2026-08-15": {
+   "headline": "単語15語＋句表現5 つ（研究開発・新製品開発（R&D））",
+   "sub": "長文「Halverson Instruments Reports Progress on Water Sensor」",
    "items": [
     {
      "label": "単語",
@@ -43,19 +43,19 @@ window.__portalStatus({
     }
    ]
   },
-  "2026-08-14": {
-   "headline": "単語が未生成です",
-   "sub": "",
+  "2026-08-16": {
+   "headline": "単語15語＋句表現5 つ（空港保安・出入国）",
+   "sub": "長文「Getting Through the Airport: A Traveler's Checklist」",
    "items": [
     {
      "label": "単語",
-     "state": "stale",
-     "detail": "未生成"
+     "state": "ready",
+     "detail": "15語＋5句"
     },
     {
      "label": "長文",
-     "state": "none",
-     "detail": "—"
+     "state": "ready",
+     "detail": "あり"
     },
     {
      "label": "本編",
@@ -65,5 +65,5 @@ window.__portalStatus({
    ]
   }
  },
- "updated": "2026-08-12"
+ "updated": "2026-08-14"
 });

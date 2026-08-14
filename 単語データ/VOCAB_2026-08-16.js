@@ -1,5 +1,5 @@
 window.__addVocab({
-  "date": "2026-08-13",
+  "date": "2026-08-16",
   "level": "600",
   "theme": "空港保安・出入国",
   "words": [

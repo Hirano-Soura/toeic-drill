@@ -1,5 +1,5 @@
 window.__addDrill({
-  "date": "2026-08-12",
+  "date": "2026-08-19",
   "track": "G",
   "topicNo": "G4",
   "field": "文法",

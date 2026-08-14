@@ -438,63 +438,63 @@ obstruct | 2026-08-09
 [句] in the vicinity of A | 2026-08-09
 [句] at A's own risk | 2026-08-09
 [句] be advised to do | 2026-08-09
-appraisal | 2026-08-11
-probation | 2026-08-11
-morale | 2026-08-11
-raise | 2026-08-11
-bonus | 2026-08-11
-tenure | 2026-08-11
-seniority | 2026-08-11
-layoff | 2026-08-11
-severance | 2026-08-11
-onboarding | 2026-08-11
-mentor | 2026-08-11
-milestone | 2026-08-11
-commend | 2026-08-11
-promotion | 2026-08-11
-excel | 2026-08-11
-[句] be promoted to A | 2026-08-11
-[句] on the basis of A | 2026-08-11
-[句] fall short of A | 2026-08-11
-[句] in recognition of A | 2026-08-11
-[句] live up to A | 2026-08-11
-prototype | 2026-08-12
-patent | 2026-08-12
-innovation | 2026-08-12
-feasibility | 2026-08-12
-laboratory | 2026-08-12
-breakthrough | 2026-08-12
-refine | 2026-08-12
-deploy | 2026-08-12
-collaborate | 2026-08-12
-discontinue | 2026-08-12
-anticipate | 2026-08-12
-preliminary | 2026-08-12
-rigorous | 2026-08-12
-compile | 2026-08-12
-threshold | 2026-08-12
-[句] come up with A | 2026-08-12
-[句] in collaboration with A | 2026-08-12
-[句] be based on A | 2026-08-12
-[句] account for A | 2026-08-12
-[句] on a trial basis | 2026-08-12
-passport | 2026-08-13
-visa | 2026-08-13
-declare | 2026-08-13
-inspect | 2026-08-13
-screening | 2026-08-13
-immigration | 2026-08-13
-baggage | 2026-08-13
-carry-on | 2026-08-13
-duty-free | 2026-08-13
-compartment | 2026-08-13
-turbulence | 2026-08-13
-confiscate | 2026-08-13
-expiration | 2026-08-13
-identification | 2026-08-13
-exempt | 2026-08-13
-[句] be exempt from A | 2026-08-13
-[句] clear A | 2026-08-13
-[句] be prohibited from -ing | 2026-08-13
-[句] for security reasons | 2026-08-13
-[句] in possession of A | 2026-08-13
+appraisal | 2026-08-14
+probation | 2026-08-14
+morale | 2026-08-14
+raise | 2026-08-14
+bonus | 2026-08-14
+tenure | 2026-08-14
+seniority | 2026-08-14
+layoff | 2026-08-14
+severance | 2026-08-14
+onboarding | 2026-08-14
+mentor | 2026-08-14
+milestone | 2026-08-14
+commend | 2026-08-14
+promotion | 2026-08-14
+excel | 2026-08-14
+[句] be promoted to A | 2026-08-14
+[句] on the basis of A | 2026-08-14
+[句] fall short of A | 2026-08-14
+[句] in recognition of A | 2026-08-14
+[句] live up to A | 2026-08-14
+prototype | 2026-08-15
+patent | 2026-08-15
+innovation | 2026-08-15
+feasibility | 2026-08-15
+laboratory | 2026-08-15
+breakthrough | 2026-08-15
+refine | 2026-08-15
+deploy | 2026-08-15
+collaborate | 2026-08-15
+discontinue | 2026-08-15
+anticipate | 2026-08-15
+preliminary | 2026-08-15
+rigorous | 2026-08-15
+compile | 2026-08-15
+threshold | 2026-08-15
+[句] come up with A | 2026-08-15
+[句] in collaboration with A | 2026-08-15
+[句] be based on A | 2026-08-15
+[句] account for A | 2026-08-15
+[句] on a trial basis | 2026-08-15
+passport | 2026-08-16
+visa | 2026-08-16
+declare | 2026-08-16
+inspect | 2026-08-16
+screening | 2026-08-16
+immigration | 2026-08-16
+baggage | 2026-08-16
+carry-on | 2026-08-16
+duty-free | 2026-08-16
+compartment | 2026-08-16
+turbulence | 2026-08-16
+confiscate | 2026-08-16
+expiration | 2026-08-16
+identification | 2026-08-16
+exempt | 2026-08-16
+[句] be exempt from A | 2026-08-16
+[句] clear A | 2026-08-16
+[句] be prohibited from -ing | 2026-08-16
+[句] for security reasons | 2026-08-16
+[句] in possession of A | 2026-08-16

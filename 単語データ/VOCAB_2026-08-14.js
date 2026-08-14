@@ -1,5 +1,5 @@
 window.__addVocab({
-  "date": "2026-08-11",
+  "date": "2026-08-14",
   "level": "600",
   "theme": "人事評価・昇進",
   "words": [

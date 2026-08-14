@@ -779,7 +779,7 @@ window.__addVocab({
   ]
 });
 window.__addVocab({
-  "date": "2026-08-11",
+  "date": "2026-08-14",
   "level": "600",
   "theme": "人事評価・昇進",
   "words": [
@@ -808,12 +808,12 @@ window.__addVocab({
   ]
 });
 window.__addVocab({
-  "date": "2026-08-12",
+  "date": "2026-08-15",
   "level": "600",
   "theme": "研究開発・新製品開発（R&D）",
   "words": [
     {"en": "prototype", "pos": "名", "ja": "試作品、原型", "ex": "The engineering team completed the first prototype of the water sensor in June.", "exJa": "技術チームは6月にその水質センサーの最初の試作品を完成させました。", "note": "類義: model, trial version, mock-up。build/develop/test a prototype のコロケーションで出ます。製品開発の記事(Part 7)の定番語です。"},
-    {"en": "patent", "pos": "名/動", "trans": "vt", "ja": "特許、特許権／～の特許を取る", "ex": "The company has applied to patent the coating used on the sensor.", "exJa": "その会社はセンサーに使われている塗膜の特許を申請しました。", "note": "名詞では file for / apply for a patent、動詞では他動詞で patent a design のように直接目的語をとります。類義(名): exclusive right。patent pending「特許出願中」も頻出です。"},
+    {"en": "patent", "pos": "名/動", "trans": "vt", "ja": "(名)特許、特許権 ／ (動)～の特許を取る", "ex": "The company has applied to patent the coating used on the sensor.", "exJa": "その会社はセンサーに使われている塗膜の特許を申請しました。", "note": "名詞では file for / apply for a patent、動詞では他動詞で patent a design のように直接目的語をとります。類義(名): exclusive right。patent pending「特許出願中」も頻出です。"},
     {"en": "innovation", "pos": "名", "ja": "革新、革新的な製品", "ex": "The innovation was praised as the biggest advance in the industry this year.", "exJa": "その革新は今年の業界最大の進歩だと称賛されました。", "note": "類義: breakthrough, advance, new development。形容詞 innovative「革新的な」も同時に覚えます。Part 7の言い換えで innovation ⇔ new technology がよく狙われます。"},
     {"en": "feasibility", "pos": "名", "ja": "実現可能性", "ex": "A feasibility study confirmed that the device could be produced at a reasonable cost.", "exJa": "実現可能性調査により、その機器が妥当なコストで生産できることが確認されました。", "note": "feasibility study「実現可能性調査」の形でほぼ必ず出ます。形容詞 feasible「実現可能な」＝ practical, workable, viable。"},
     {"en": "laboratory", "pos": "名", "ja": "研究所、実験室", "ex": "All samples are analyzed at the company's central laboratory in Aurora.", "exJa": "すべての試料は同社のオーロラにある中央研究所で分析されます。", "note": "口語では lab と略します。類義: research facility, research center。Part 7で laboratory ⇔ research facility の言い換えが狙われます。"},
@@ -837,7 +837,7 @@ window.__addVocab({
   ]
 });
 window.__addVocab({
-  "date": "2026-08-13",
+  "date": "2026-08-16",
   "level": "600",
   "theme": "空港保安・出入国",
   "words": [
